@@ -67,17 +67,22 @@ Display original color image, histogram, enhanced image, and enhanced histogram 
 
 ---
 
-## Program
 
 ### Developed By:
-**Name:** ____________________________  
+**Name:** GOKHULRAJ V
 
 ### Register No:
-____________________________  
+212223230064 
 
 ---
 
 ##  Output
+
+![alt text](image.png)
+![alt text](image-1.png)
+
+![alt text](image-2.png)
+![alt text](image-3.png)
 
 ### Grayscale Histogram Equalization
 
@@ -85,6 +90,12 @@ ____________________________
 - Histogram of original grayscale image is plotted  
 - Enhanced image after histogram equalization is displayed  
 - Histogram of enhanced grayscale image shows improved contrast  
+
+##  Output
+
+![alt text](image-6.png)
+![alt text](image-4.png)
+![alt text](image-5.png)
 
 ### Color Image Histogram Equalization
 
